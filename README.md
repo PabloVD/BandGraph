@@ -8,7 +8,7 @@ Given a list of bands and artists belonging to a musical movement, create a grap
 
 Data is is stored as text files with several rows, each of them with the following format: `band;members;collaborations`. `members` and `collaborations` are lists of musicians or bands separated by commas `,`. `collaborations` includes collaborations between bands and musicians from other projects, and also between bands in songs or split albums. Most of info has been extracted from [Wikipedia](https://en.wikipedia.org), [Discogs](https://www.discogs.com/), [Rate Your Music](https://rateyourmusic.com/), [Spotify](https://spotify.com/) and other sources.
 
-**See a web application with examples [here](https://pablovd.github.io/misc/musicgraph.html).**
+**See a web application with examples [here](https://pablovd.github.io/misc/bandgraph.html).**
 
 ## Installation
 
