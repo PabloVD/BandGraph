@@ -1,7 +1,16 @@
-Extremoduro;Robe Iniesta,Iñaki Antón "Uoho";Fito Cabrales
-Platero y tú;Fito Cabrales,Iñaki Antón "Uoho"
-Extrechinato y tú;Robe Iniesta,Iñaki Antón "Uoho",Fito Cabrales
+Extremoduro;Robe Iniesta,Iñaki Antón "Uoho",Miguel Colino,José Ignacio Cantera,Diego Garay;Fito Cabrales,Ariel Rot,Salvador Domínguez
+Platero y tú;Fito Cabrales,Iñaki Antón "Uoho";Robe Iniesta
+Extrechinato y tú;Robe Iniesta,Iñaki Antón "Uoho",Fito Cabrales,Manolo Chinato
 Robe;Robe Iniesta
-Inconscientes;Iñaki Antón "Uoho"
+Inconscientes;Iñaki Antón "Uoho",Miguel Colino,José Ignacio Cantera
 Uoho;Iñaki Antón "Uoho"
-Fito y los Fitipaldis;Fito Cabrales
+Fito y los Fitipaldis;Fito Cabrales,Miguel Colino;Robe Iniesta
+Pedrá;Robe Iniesta,Iñaki Antón "Uoho",Selu Nieto,Diego Garay
+Reincidentes;Selu Nieto
+Leiva;;Robe Iniesta
+Banzai;Salvador Domínguez
+Los Rodríguez;Ariel Rot
+Tequila;Ariel Rot
+Quemando Ruedas;Diego Garay
+Cicatriz;Diego Garay
+Antisocial;Diego Garay
