@@ -14,7 +14,7 @@ def create_graph(dataframe: pd.DataFrame, coll=True) -> nx.Graph:
     # Second, add members
     for i, band in dataframe.iterrows():
         
-        if band["Members"] is not None:
+        if isinstance(band["Members"], str):
 
             for member in band["Members"].split(","):
                 if not (member in graph):
@@ -26,7 +26,7 @@ def create_graph(dataframe: pd.DataFrame, coll=True) -> nx.Graph:
         # Then, add collaborations
         # If there are elements in the collaborations column
         if not dataframe['Collaborations'].isnull().values.sum()==len(dataframe):
-            if coll and band["Collaborations"] is not None:
+            if coll and isinstance(band["Collaborations"], str):
                 for person in band["Collaborations"].split(","):
                     if not (person in graph):
 
