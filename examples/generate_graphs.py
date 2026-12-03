@@ -9,8 +9,7 @@ datapath = "../data/"
 show_colls = True
 
 # Arguments for the Sigma graph
-args = {"node_size":0,
-        "node_color":"type",
+args = {"node_color":"type",
         "edge_color":"type",
         "label_density":10,
         "node_border_color_from":"node",
@@ -23,12 +22,12 @@ datafiles = sorted(glob.glob(datapath+"*txt"))
 for filename in datafiles:
     dataname = filename.replace(".txt","").replace(datapath,"")
     print(dataname)
-    
+
     dataframe = load_data(filename)
 
     graph = create_graph(dataframe, coll=show_colls)
-    args["node_size"] = graph.degree
-    
-    sig = Sigma(graph, **args)
-    
-    sig.write_html(graph,"../graphs/"+dataname+'.html', fullscreen=True, **args)
+
+    sig = Sigma(graph, node_size=graph.degree, height=None, raw_height="calc(100vh - 16px)", **args)
+    sig.to_html(dataname+".html")
+    # Close the widget, otherwise the next html files would also embed this graph
+    sig.close()

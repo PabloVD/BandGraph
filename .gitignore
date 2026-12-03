@@ -3,3 +3,7 @@
 *.ipynb_checkpoints
 uv.lock
 .python-version
+
+# Generated website
+graphs/
+_site/

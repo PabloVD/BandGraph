@@ -8,7 +8,7 @@ Given a list of bands and artists belonging to a musical movement, create a grap
 
 Data is is stored as text files with several rows, each of them with the following format: `band;members;collaborations`. `members` and `collaborations` are lists of musicians or bands separated by commas `,`. `collaborations` includes collaborations between bands and musicians from other projects, and also between bands in songs or split albums. Most of info has been extracted from [Wikipedia](https://en.wikipedia.org), [Discogs](https://www.discogs.com/), [Rate Your Music](https://rateyourmusic.com/), [Spotify](https://spotify.com/) and other sources.
 
-**See a web application with examples [here](https://pablovd.github.io/misc/bandgraph.html).**
+**See a web application with examples [here](https://pablovd.github.io/BandGraph/).**
 
 ## Installation
 
@@ -54,9 +54,20 @@ args = {"node_size":0,
 sig = Sigma(graph, **args)
 ```
 
+## Website
+
+The [web application](https://pablovd.github.io/BandGraph/) is built from the files in `data/` and deployed to GitHub Pages by the [deploy workflow](.github/workflows/deploy.yml) on every push to `master`. Adding a new `data/<scene>.txt` file is enough to add it to the dropdown menu (you can give it a display name in `DISPLAY_NAMES` in [scripts/build_site.py](scripts/build_site.py)).
+
+To build the website locally:
+
+```sh
+uv run python scripts/build_site.py --out _site
+python -m http.server -d _site
+```
+
 ## Examples
 
-**See a web application with examples [here](https://pablovd.github.io/misc/musicgraph.html).**
+**See a web application with examples [here](https://pablovd.github.io/BandGraph/).**
 
 Example graph, showing the [Jazz](https://en.wikipedia.org/wiki/Jazz) scene
 
